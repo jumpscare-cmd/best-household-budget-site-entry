@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kakeibo House — The Sato Family Budget</title>
+<meta name="description" content="A working household budget site: monthly overview, transaction tracking, budget planner, spending breakdown and savings goals for an example Japanese family.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">¥</span> Kakeibo House</a>
+    <nav id="nav" aria-label="Sections"></nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><span data-household></span></p>
+    <p>Figures are the example household's budget for November 2026. Your changes are
+    saved on this device only. <button type="button" data-reset-example class="linklike">Restore the example data</button></p>
+    <p class="muted">Kakeibo House · <span id="year"></span> · A household ledger that adds up.</p>
+  </div>
+</footer>
+</body>
+</html>
